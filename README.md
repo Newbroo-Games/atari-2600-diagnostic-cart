@@ -13,8 +13,7 @@ timer, so a bad 6532 can't stop its screen from coming up.
 
 ## Running it
 
-Put the ROM on a 4K cartridge (an EPROM board or a flash cart), or open it in an
-emulator such as Stella. Plug a joystick into the left port: its fire button switches
+Put the ROM on a 4K cartridge (an EPROM board or a flash cart). Plug a joystick into the left port: its fire button switches
 between the test screen and the hue screen.
 
 NTSC consoles only. Some clone consoles (the Flashback 2) don't run its RAM and timer
